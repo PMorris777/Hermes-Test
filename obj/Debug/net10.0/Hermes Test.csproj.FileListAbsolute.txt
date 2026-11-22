@@ -1,0 +1,14 @@
+C:\Users\pmorr\Desktop\Hermes Test\bin\Debug\net10.0\Hermes Test.exe
+C:\Users\pmorr\Desktop\Hermes Test\bin\Debug\net10.0\Hermes Test.deps.json
+C:\Users\pmorr\Desktop\Hermes Test\bin\Debug\net10.0\Hermes Test.runtimeconfig.json
+C:\Users\pmorr\Desktop\Hermes Test\bin\Debug\net10.0\Hermes Test.dll
+C:\Users\pmorr\Desktop\Hermes Test\bin\Debug\net10.0\Hermes Test.pdb
+C:\Users\pmorr\Desktop\Hermes Test\obj\Debug\net10.0\Hermes Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pmorr\Desktop\Hermes Test\obj\Debug\net10.0\Hermes Test.AssemblyInfoInputs.cache
+C:\Users\pmorr\Desktop\Hermes Test\obj\Debug\net10.0\Hermes Test.AssemblyInfo.cs
+C:\Users\pmorr\Desktop\Hermes Test\obj\Debug\net10.0\Hermes Test.csproj.CoreCompileInputs.cache
+C:\Users\pmorr\Desktop\Hermes Test\obj\Debug\net10.0\Hermes Test.dll
+C:\Users\pmorr\Desktop\Hermes Test\obj\Debug\net10.0\refint\Hermes Test.dll
+C:\Users\pmorr\Desktop\Hermes Test\obj\Debug\net10.0\Hermes Test.pdb
+C:\Users\pmorr\Desktop\Hermes Test\obj\Debug\net10.0\Hermes Test.genruntimeconfig.cache
+C:\Users\pmorr\Desktop\Hermes Test\obj\Debug\net10.0\ref\Hermes Test.dll
