@@ -1,7 +1,7 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj": {}
+    "c:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj": {}
   },
   "projects": {
     "C:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\Hermes Test.csproj": {
@@ -43,6 +43,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
             "Microsoft.Extensions.DependencyInjection": {
               "target": "Package",
               "version": "[11.0.0, )"
@@ -54,6 +58,10 @@
             "Microsoft.Extensions.Options": {
               "target": "Package",
               "version": "[11.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.4.6, )"
             }
           },
           "imports": [
@@ -68,6 +76,9 @@
           "assetTargetFallback": true,
           "warn": true,
           "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
@@ -76,14 +87,14 @@
         }
       }
     },
-    "C:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj": {
+    "c:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj",
+        "projectUniqueName": "c:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj",
         "projectName": "HermesTest.Tests",
-        "projectPath": "C:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj",
+        "projectPath": "c:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj",
         "packagesPath": "C:\\Users\\pmorr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\obj\\",
+        "outputPath": "c:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\pmorr\\AppData\\Roaming\\NuGet\\NuGet.Config"
