@@ -11,10 +11,12 @@ namespace HermesTest.Services
     {
         /// <summary>
         /// Fetches all inventory records from the API, handling pagination internally.
-        /// Uses parallel requests for efficiency.
+        /// Uses parallel requests for efficiency after fetching the first page.
         /// </summary>
-        /// <returns>An async enumerable stream of records.</returns>
-        /// <exception cref="HttpRequestException">When the API is unreachable or returns errors.</exception>
-        Task<IEnumerable<Record>> GetAllRecordsAsync();
+        /// <param name="cancellationToken">Cancellation token for the operation.</param>
+        /// <returns>Collection of all records from all pages.</returns>
+        /// <exception cref="ApiCommunicationException">When network communication fails after retries.</exception>
+        /// <exception cref="ApiResponseException">When API returns unexpected response format or status codes.</exception>
+        Task<IEnumerable<Record>> GetAllRecordsAsync(CancellationToken cancellationToken = default);
     }
 }

@@ -104,3 +104,15 @@ C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\obj\Debug\net8.0\re
 C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\obj\Debug\net8.0\HermesTest.Tests.pdb
 C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\obj\Debug\net8.0\HermesTest.Tests.genruntimeconfig.cache
 C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\obj\Debug\net8.0\ref\HermesTest.Tests.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\Castle.Core.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\Moq.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\pmorr\OneDrive\Desktop\Hermes Test\HermesTest.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll

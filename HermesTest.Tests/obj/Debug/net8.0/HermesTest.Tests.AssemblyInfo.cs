@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HermesTest.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e28e7c9ceb5bd9c465732327c16f25df3a0bd43")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+32496266fe3b456b334adfaa729b649b2bd81e77")]
 [assembly: System.Reflection.AssemblyProductAttribute("HermesTest.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HermesTest.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
