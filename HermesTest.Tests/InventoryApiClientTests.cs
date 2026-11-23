@@ -207,17 +207,18 @@ namespace HermesTest.Tests
             int attemptCount = 0;
 
             // Act & Assert
-            Assert.ThrowsAsync<HttpRequestException>(async () =>
-            {
-                await policy.ExecuteAsync<int>(
-                    operation: async (ct) =>
+            var ex = Assert.ThrowsAsync<HttpRequestException>(
+                async () => await policy.ExecuteAsync<int>(
+                    operation: (ct) =>
                     {
                         attemptCount++;
-                        throw new HttpRequestException("Not found", null, HttpStatusCode.NotFound);
+                        return Task.FromException<int>(
+                            new HttpRequestException("Not found", null, HttpStatusCode.NotFound));
                     },
-                    isTransient: RetryPolicy.IsTransientException);
-            });
-
+                    isTransient: RetryPolicy.IsTransientException)
+            );
+            
+            Assert.IsNotNull(ex);
             Assert.That(attemptCount, Is.EqualTo(1)); // Should not retry
         }
 

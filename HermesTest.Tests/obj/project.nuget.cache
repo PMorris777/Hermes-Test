@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ebYKWKUoNHw=",
+  "dgSpecHash": "GWQKtFAR3gE=",
   "success": true,
-  "projectFilePath": "c:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj",
+  "projectFilePath": "C:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\pmorr\\.nuget\\packages\\castle.core\\5.2.1\\castle.core.5.2.1.nupkg.sha512",
     "C:\\Users\\pmorr\\.nuget\\packages\\coverlet.collector\\6.0.0\\coverlet.collector.6.0.0.nupkg.sha512",

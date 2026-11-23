@@ -2188,11 +2188,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "c:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj",
       "projectName": "HermesTest.Tests",
-      "projectPath": "c:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj",
+      "projectPath": "C:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\HermesTest.Tests.csproj",
       "packagesPath": "C:\\Users\\pmorr\\.nuget\\packages\\",
-      "outputPath": "c:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\obj\\",
+      "outputPath": "C:\\Users\\pmorr\\OneDrive\\Desktop\\Hermes Test\\HermesTest.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\pmorr\\AppData\\Roaming\\NuGet\\NuGet.Config"
