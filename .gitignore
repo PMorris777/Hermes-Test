@@ -1,0 +1,73 @@
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio cache/options
+.vs/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider cache/options
+.idea/
+*.sln.iml
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userprefs
+
+# Local History for Visual Studio
+.localhistory/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.template
+
+# BeatPulse healthcheck temp database
+healthchecksdb
+
+# Diagnostic files
+*.trx
+*.coverage
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# User Secrets
+**/secrets.json
+user-secrets-id
+
+# IDE specific files
+.DS_Store
+Thumbs.db
+
+# Project-specific
+*.log
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+# Testing
+TestResults/
+.coverage/
+coverage.xml
+
+# Rider
+.idea/
+
+# macOS
+.DS_Store
+*.swp
+
+# Linux
+*~
