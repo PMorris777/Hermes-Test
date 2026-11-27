@@ -71,3 +71,12 @@ coverage.xml
 
 # Linux
 *~
+
+# Dead/Legacy Code
+Core/
+
+# Development Process Documents
+IDEA.md
+IMPLEMENTATION_PLAN.md
+REQUIREMENTS_VERIFICATION.md
+SETUP_VERIFICATION.md
