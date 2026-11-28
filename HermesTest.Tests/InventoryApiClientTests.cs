@@ -1,8 +1,6 @@
-using NUnit.Framework;
 using HermesTest.Configuration;
 using HermesTest.Models;
 using HermesTest.Services;
-using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Logging.Abstractions;
 using Microsoft.Extensions.Options;
 using System.Net;

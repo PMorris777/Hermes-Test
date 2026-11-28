@@ -423,7 +423,7 @@ appsettings.json
 └─ PageSize: 20
 
 User Secrets (overwrites ApiKey above)
-└─ InventoryApi:ApiKey: 20a5b2bc-7925-43ce-a582-e61d8829ad87
+└─ InventoryApi:ApiKey: <your_api_key_here>
 
 Environment Variables (overwrites all, for CI/CD)
 └─ InventoryApi__ApiKey: <production-key>
@@ -431,7 +431,7 @@ Environment Variables (overwrites all, for CI/CD)
 Result at Runtime:
 {
   "BaseUrl": "https://stg.prologmobile.com",
-  "ApiKey": "20a5b2bc-7925-43ce-a582-e61d8829ad87",  // From secrets
+  "ApiKey": "<your_api_key_here>",  // From secrets
   "MaxRetries": 3,
   "RetryDelayMs": 1000,
   "TimeoutSeconds": 30,

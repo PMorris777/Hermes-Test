@@ -77,7 +77,7 @@ User secrets securely store the API key **outside** the repository.
 dotnet user-secrets init
 
 # Store the API key
-dotnet user-secrets set "InventoryApi:ApiKey" "20a5b2bc-7925-43ce-a582-e61d8829ad87"
+dotnet user-secrets set "InventoryApi:ApiKey" "<your_api_key_here>"
 
 # Verify (optional)
 dotnet user-secrets list
@@ -267,7 +267,7 @@ External API (Prolog Mobile)
 **Bearer Token** via Authorization header:
 ```http
 GET /api/records?page=1 HTTP/1.1
-Authorization: Bearer 20a5b2bc-7925-43ce-a582-e61d8829ad87
+Authorization: Bearer <your_api_key_here>
 ```
 
 ---

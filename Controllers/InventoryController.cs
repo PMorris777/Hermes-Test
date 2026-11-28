@@ -1,7 +1,6 @@
 using HermesTest.Models;
 using HermesTest.Services;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.Extensions.Logging;
 
 namespace HermesTest.Controllers
 {

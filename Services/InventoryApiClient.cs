@@ -1,6 +1,5 @@
 using HermesTest.Configuration;
 using HermesTest.Models;
-using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using System.Text.Json;
 

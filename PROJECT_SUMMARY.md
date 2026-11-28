@@ -232,7 +232,7 @@ docker run -e InventoryApi__ApiKey="..." inventory-service
 
 **User Secrets** (Local - NOT in repo):
 ```
-InventoryApi:ApiKey = 20a5b2bc-7925-43ce-a582-e61d8829ad87
+InventoryApi:ApiKey = <your_api_key_here>
 ```
 
 **Environment Variables** (CI/CD - Overwrites all):
