@@ -1,4 +1,4 @@
-namespace HermesTest.Services
+namespace InventoryAggregator.Services
 {
     /// <summary>
     /// Base exception for inventory API errors.

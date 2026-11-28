@@ -1,4 +1,4 @@
-namespace HermesTest.Models
+namespace InventoryAggregator.Models
 {
     /// <summary>
     /// Represents the complete aggregation response returned to the client.

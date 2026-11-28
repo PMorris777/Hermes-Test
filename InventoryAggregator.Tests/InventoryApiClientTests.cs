@@ -1,12 +1,12 @@
-using HermesTest.Configuration;
-using HermesTest.Models;
-using HermesTest.Services;
+using InventoryAggregator.Configuration;
+using InventoryAggregator.Models;
+using InventoryAggregator.Services;
 using Microsoft.Extensions.Logging.Abstractions;
 using Microsoft.Extensions.Options;
 using System.Net;
 using System.Text.Json;
 
-namespace HermesTest.Tests
+namespace InventoryAggregator.Tests
 {
     [TestFixture]
     public class InventoryApiClientTests

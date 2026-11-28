@@ -1,4 +1,4 @@
-namespace HermesTest.Models
+namespace InventoryAggregator.Models
 {
     /// <summary>
     /// Represents the aggregated inventory data for a single category.

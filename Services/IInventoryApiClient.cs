@@ -1,6 +1,6 @@
-using HermesTest.Models;
+using InventoryAggregator.Models;
 
-namespace HermesTest.Services
+namespace InventoryAggregator.Services
 {
     /// <summary>
     /// Interface for fetching inventory records from the external API.

@@ -1,4 +1,4 @@
-namespace HermesTest.Models
+namespace InventoryAggregator.Models
 {
     /// <summary>
     /// Represents the most recently updated record within a category.

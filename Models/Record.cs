@@ -1,4 +1,4 @@
-namespace HermesTest.Models
+namespace InventoryAggregator.Models
 {
     /// <summary>
     /// Represents a single inventory record from the Prolog Mobile API.

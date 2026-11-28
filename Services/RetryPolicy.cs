@@ -1,4 +1,4 @@
-namespace HermesTest.Services
+namespace InventoryAggregator.Services
 {
     /// <summary>
     /// Encapsulates hand-written retry logic with exponential backoff.

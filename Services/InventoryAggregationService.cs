@@ -1,6 +1,6 @@
-using HermesTest.Models;
+using InventoryAggregator.Models;
 
-namespace HermesTest.Services
+namespace InventoryAggregator.Services
 {
     /// <summary>
     /// Pure business logic for aggregating inventory records by category.

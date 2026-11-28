@@ -1,4 +1,4 @@
-namespace HermesTest.Models
+namespace InventoryAggregator.Models
 {
     public class BaseEntity
     {

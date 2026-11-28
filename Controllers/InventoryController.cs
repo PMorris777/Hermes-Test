@@ -1,8 +1,8 @@
-using HermesTest.Models;
-using HermesTest.Services;
+using InventoryAggregator.Models;
+using InventoryAggregator.Services;
 using Microsoft.AspNetCore.Mvc;
 
-namespace HermesTest.Controllers
+namespace InventoryAggregator.Controllers
 {
     /// <summary>
     /// Provides HTTP endpoints for inventory aggregation operations.

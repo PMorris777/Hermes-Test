@@ -1,5 +1,5 @@
-using HermesTest.Configuration;
-using HermesTest.Services;
+using InventoryAggregator.Configuration;
+using InventoryAggregator.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 

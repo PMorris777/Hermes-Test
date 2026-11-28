@@ -1,7 +1,7 @@
-using HermesTest.Models;
-using HermesTest.Services;
+using InventoryAggregator.Models;
+using InventoryAggregator.Services;
 
-namespace HermesTest.Tests
+namespace InventoryAggregator.Tests
 {
     [TestFixture]
     public class InventoryAggregationServiceTests

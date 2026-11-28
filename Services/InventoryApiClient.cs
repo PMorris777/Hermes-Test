@@ -1,9 +1,9 @@
-using HermesTest.Configuration;
-using HermesTest.Models;
+using InventoryAggregator.Configuration;
+using InventoryAggregator.Models;
 using Microsoft.Extensions.Options;
 using System.Text.Json;
 
-namespace HermesTest.Services
+namespace InventoryAggregator.Services
 {
     /// <summary>
     /// Fetches inventory records from the Prolog Mobile API.

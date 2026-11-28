@@ -1,4 +1,4 @@
-namespace HermesTest.Configuration
+namespace InventoryAggregator.Configuration
 {
     /// <summary>
     /// Configuration settings for the Inventory API client.
