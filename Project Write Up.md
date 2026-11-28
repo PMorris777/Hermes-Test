@@ -55,11 +55,10 @@ The bulk of the work is done in the `InventoryApiClient` in terms of calling you
 Exceptions were hand written as opposed to using any sort of service. I personally like having better control over how exceptions are handled and the information from them disseminated. No service is used to handle that; I am just using the public objects when needed.
 
 
-
 Now there are several limitations that I am aware of: First and formost: right now it does not have a good way of handling API changes on the client side. So if you change your APIs, the errors can be handled but work would stop. Ideally in a more complete project there would be an additional "Anti-Corruption Layer", a sort of service that has a static contract my API calls would go against while the implementation details are handled in the AC Layer to isolate refactors when endpoints are updated.
 
 I am also not handling much in the way of caching to speed up subsequent calls, and I am not really doing anything to validate the data beyond error handling. So if you changed your APIs to return garbage data, then my program will take what it gets and display it best it can.
 
 As this is effectively a prototype, I also did not take too much time to handle encapsalation which does leave things vulnerable when another developer goes to make changes. And mixing with the above points: if this wasn't a prototype/test I would prefer to have some sort of additional permissions verification per user instead of the just the API key for the project.
 
-In terms of what I would do differently: I would want to work more closely with ya'll for the API to keep the testing loop tight and verify different things along the way. ___ I am not counting any future enhancements or the limitations I mentioned above as my expectation would be to work on those features in "future sprints".
+In terms of what I would do differently: I would want to work more closely with ya'll for the API to keep the testing loop tight and verify different things along the way. ___ I am not counting any future enhancements or the limitations I mentioned above as my expectation would be to work on those features in "future sprints". I would also rather remake this as a more simple console application that could be ran locally, call the right endpoints, and then display the results.
