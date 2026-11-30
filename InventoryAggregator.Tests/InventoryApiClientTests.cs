@@ -3,6 +3,7 @@ using InventoryAggregator.Models;
 using InventoryAggregator.Services;
 using Microsoft.Extensions.Logging.Abstractions;
 using Microsoft.Extensions.Options;
+using System.Collections.Concurrent;
 using System.Net;
 using System.Text.Json;
 
@@ -71,7 +72,96 @@ namespace InventoryAggregator.Tests
                 });
             }
 
-            return JsonSerializer.Serialize(response);
+            return JsonSerializer.Serialize(response, new JsonSerializerOptions
+            {
+                PropertyNamingPolicy = JsonNamingPolicy.CamelCase
+            });
+        }
+
+        private sealed class StubHttpMessageHandler : HttpMessageHandler
+        {
+            private readonly Func<HttpRequestMessage, HttpResponseMessage> _send;
+
+            public StubHttpMessageHandler(Func<HttpRequestMessage, HttpResponseMessage> send)
+            {
+                _send = send;
+            }
+
+            protected override Task<HttpResponseMessage> SendAsync(
+                HttpRequestMessage request, CancellationToken cancellationToken)
+            {
+                return Task.FromResult(_send(request));
+            }
+        }
+
+        [Test]
+        public async Task GetAllRecordsAsync_UsesApiKeyAndReadsCamelCasePages()
+        {
+            _settings.PageSize = 2;
+            var requests = new ConcurrentBag<(string Query, bool HasApiKey, bool HasAuthorization)>();
+            using var httpClient = new HttpClient(new StubHttpMessageHandler(request =>
+            {
+                var query = request.RequestUri!.Query;
+                var hasApiKey = request.Headers.TryGetValues("X-Api-Key", out var values)
+                    && values.Single() == _settings.ApiKey;
+                requests.Add((query, hasApiKey, request.Headers.Authorization != null));
+                var firstPage = query == "?page=1&pageSize=2";
+                return new HttpResponseMessage(HttpStatusCode.OK)
+                {
+                    Content = new StringContent(CreateMockResponseJson(firstPage ? 1 : 2, 2, 3, firstPage ? 2 : 1))
+                };
+            }));
+            var client = new InventoryApiClient(httpClient, Options.Create(_settings), NullLogger<InventoryApiClient>.Instance);
+
+            var records = (await client.GetAllRecordsAsync()).ToList();
+
+            Assert.That(requests.Select(r => r.Query), Is.EquivalentTo(new[] { "?page=1&pageSize=2", "?page=2&pageSize=2" }));
+            Assert.That(requests.All(r => r.HasApiKey && !r.HasAuthorization), Is.True);
+            Assert.That(records.Select(r => r.Id), Is.EqualTo(new[] { 1, 2, 3 }));
+            Assert.That(records[0].Name, Is.EqualTo("Item 1"));
+            Assert.That(records[0].Quantity, Is.EqualTo(5));
+        }
+
+        [Test]
+        public async Task GetAllRecordsAsync_RetriesRateLimitAndReturnsRecords()
+        {
+            _settings.RetryDelayMs = 1;
+            var attempts = 0;
+            using var httpClient = new HttpClient(new StubHttpMessageHandler(_ =>
+            {
+                if (Interlocked.Increment(ref attempts) == 1)
+                    return new HttpResponseMessage(HttpStatusCode.TooManyRequests);
+
+                return new HttpResponseMessage(HttpStatusCode.OK)
+                {
+                    Content = new StringContent(CreateMockResponseJson(1, 20, 1, 1))
+                };
+            }));
+            var client = new InventoryApiClient(httpClient, Options.Create(_settings), NullLogger<InventoryApiClient>.Instance);
+
+            var records = (await client.GetAllRecordsAsync()).ToList();
+
+            Assert.That(attempts, Is.EqualTo(2));
+            Assert.That(records.Select(r => r.Id), Is.EqualTo(new[] { 1 }));
+        }
+
+        [TestCase(HttpStatusCode.Unauthorized, 1)]
+        [TestCase(HttpStatusCode.TooManyRequests, 3)]
+        public void GetAllRecordsAsync_PropagatesFailureAfterApplicableRetries(HttpStatusCode status, int expectedAttempts)
+        {
+            _settings.RetryDelayMs = 1;
+            var attempts = 0;
+            using var httpClient = new HttpClient(new StubHttpMessageHandler(_ =>
+            {
+                Interlocked.Increment(ref attempts);
+                return new HttpResponseMessage(status);
+            }));
+            var client = new InventoryApiClient(httpClient, Options.Create(_settings), NullLogger<InventoryApiClient>.Instance);
+
+            var exception = Assert.ThrowsAsync<ApiResponseException>(async () => await client.GetAllRecordsAsync());
+
+            Assert.That(exception!.StatusCode, Is.EqualTo((int)status));
+            Assert.That(attempts, Is.EqualTo(expectedAttempts));
         }
 
         [Test]

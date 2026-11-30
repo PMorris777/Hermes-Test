@@ -13,7 +13,7 @@ How to run the application is already documented, but for consolidation:
 
 ```bash
 git clone <repository-url>
-cd "Hermes Test"
+cd "InventoryAggregator"
 dotnet restore
 ```
 

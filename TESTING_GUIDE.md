@@ -425,7 +425,7 @@ curl -w "Time: %{time_total}s\n" \
 
 **Expected Behavior**:
 - Retry: Up to 3 times
-- Backoff: 1s, 2s, 4s between retries
+- Backoff: 10s, 20s, 40s between retries
 - After 3 failures: Status 502 Bad Gateway
 - Log shows retry attempts
 

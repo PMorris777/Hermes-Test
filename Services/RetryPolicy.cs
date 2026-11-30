@@ -88,6 +88,9 @@ namespace InventoryAggregator.Services
         /// </summary>
         public static bool IsTransientException(Exception ex)
         {
+            if (ex is ApiResponseException apiEx && apiEx.StatusCode is int statusCode)
+                return IsTransientStatusCode(statusCode);
+
             // Timeout is transient
             if (ex is TimeoutException)
                 return true;

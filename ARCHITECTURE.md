@@ -120,7 +120,7 @@ public async Task<IEnumerable<Record>> GetAllRecordsAsync(CancellationToken canc
 
 - **Retry Logic** (Hand-written):
   - 3 maximum attempts
-  - Exponential backoff: 1s, 2s, 4s
+  - Exponential backoff: 10s, 20s, 40s
   - Transient errors (408, 429, 500, 503): Retry
   - Permanent errors (400, 401, 403, 404): Fail immediately
 
@@ -206,11 +206,11 @@ public async Task<T> ExecuteAsync<T>(
 **Backoff Calculation**:
 ```
 Attempt 1: Fail
-Wait 1 second
+Wait 10 seconds
 Attempt 2: Fail
-Wait 2 seconds
+Wait 20 seconds
 Attempt 3: Fail
-Wait 4 seconds
+Wait 40 seconds
 Attempt 4: Fail → Give up
 ```
 
@@ -418,7 +418,7 @@ appsettings.json
 ├─ BaseUrl: https://stg.prologmobile.com
 ├─ ApiKey: "" (EMPTY)
 ├─ MaxRetries: 3
-├─ RetryDelayMs: 1000
+├─ RetryDelayMs: 10000
 ├─ TimeoutSeconds: 30
 └─ PageSize: 20
 
@@ -433,7 +433,7 @@ Result at Runtime:
   "BaseUrl": "https://stg.prologmobile.com",
   "ApiKey": "<your_api_key_here>",  // From secrets
   "MaxRetries": 3,
-  "RetryDelayMs": 1000,
+  "RetryDelayMs": 10000,
   "TimeoutSeconds": 30,
   "PageSize": 20
 }

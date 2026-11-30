@@ -185,7 +185,7 @@ Hermes Test/
 ```bash
 # 1. Clone
 git clone <repo>
-cd "Hermes Test"
+cd "InventoryAggregator"
 
 # 2. Setup secrets
 dotnet user-secrets init
@@ -205,7 +205,7 @@ dotnet build --configuration Release
 
 # Run with environment variables
 export InventoryApi__ApiKey="<production-key>"
-dotnet ./bin/Release/net8.0/HermesTest.dll
+dotnet ./bin/Release/net8.0/InventoryAggregator.dll
 
 # Or Docker
 docker build -t inventory-service .
@@ -223,7 +223,7 @@ docker run -e InventoryApi__ApiKey="..." inventory-service
     "BaseUrl": "https://stg.prologmobile.com",
     "ApiKey": "",
     "MaxRetries": 3,
-    "RetryDelayMs": 1000,
+    "RetryDelayMs": 10000,
     "TimeoutSeconds": 30,
     "PageSize": 20
   }

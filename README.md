@@ -192,7 +192,7 @@ Configuration is loaded in this order (later overrides earlier):
 | `BaseUrl` | string | https://stg.prologmobile.com | Prolog API base URL |
 | `ApiKey` | string | (from secrets) | Bearer token for authentication |
 | `MaxRetries` | int | 3 | Maximum retry attempts on transient failures |
-| `RetryDelayMs` | int | 1000 | Initial backoff delay (1s, 2s, 4s exponential) |
+| `RetryDelayMs` | int | 10000 | Initial backoff delay (10s, 20s, 40s exponential) |
 | `TimeoutSeconds` | int | 30 | HTTP request timeout |
 | `PageSize` | int | 20 | Records per page (1-25) |
 

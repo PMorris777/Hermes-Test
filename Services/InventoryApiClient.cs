@@ -125,7 +125,7 @@ namespace InventoryAggregator.Services
             try
             {
                 var request = new HttpRequestMessage(HttpMethod.Get, url);
-                request.Headers.Authorization = new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", _settings.ApiKey);
+                request.Headers.Add("X-Api-Key", _settings.ApiKey);
 
                 using var cts = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
                 cts.CancelAfter(TimeSpan.FromSeconds(_settings.TimeoutSeconds));
@@ -143,7 +143,8 @@ namespace InventoryAggregator.Services
                 }
 
                 var content = await response.Content.ReadAsStringAsync(cancellationToken);
-                var apiResponse = JsonSerializer.Deserialize<ApiResponse>(content);
+                var apiResponse = JsonSerializer.Deserialize<ApiResponse>(content,
+                    new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
 
                 if (apiResponse == null)
                 {
