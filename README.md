@@ -106,6 +106,7 @@ dotnet run --configuration Release
 ### GET `/api/inventory/aggregated`
 
 Fetches and aggregates all inventory records from the Prolog API.
+Responses are formatted as indented JSON.
 
 **Example Response (Success - 200 OK)**:
 ```json

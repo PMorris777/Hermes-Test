@@ -15,7 +15,8 @@ builder.Services.Configure<InventoryApiSettings>(
 builder.Services.AddHttpClient<IInventoryApiClient, InventoryApiClient>();
 builder.Services.AddScoped<InventoryAggregationService>();
 
-builder.Services.AddControllers();
+builder.Services.AddControllers()
+    .AddJsonOptions(options => options.JsonSerializerOptions.WriteIndented = true);
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
